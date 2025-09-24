@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OdontoMart</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="shortcut icon" href="imagenes/icon-muela.png" type="image/svg+xml" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  <!-- AOS CSS -->
+<link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- Barra superior azul -->
+<div class="top-bar">
+    <div class="top-container">
+      <div class="left-info">
+        <span><i class="fas fa-phone-alt"></i> (464) 126-82-05</span>
+        <span><i class="fas fa-envelope"></i> alejax50@hotmail.com</span>
+        <span><i class="fas fa-map-marker-alt"></i> Allende 406, Zona centro, Salamanca, Gto.</span>
+      </div>
+      <div class="right-icons">
+        <a href="https://www.facebook.com/share/16nsDhBsgQ/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/odontomart_01?igsh=YmFpdDl0cHpuN2di" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://wa.me/524641174482" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    </div>
+      </div>
+  </div>
+  
+  <!-- NAVBAR -->
+<div class="navbar">
+  <div class="container">
+    <img src="imagenes/Logo1.png" height="40px" alt="Logo OdontoMart" />
+    <ul class="nav-links">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#acerca-de">Acerca de</a></li>
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+
+    <!-- Botón hamburguesa -->
+    <div class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+</div>
+
+<script>
+  const hamburger = document.querySelector(".hamburger");
+  const navLinks = document.querySelector(".nav-links");
+
+  hamburger.addEventListener("click", () => {
+    navLinks.classList.toggle("show");
+  });
+</script>
+  
+
+  <!-- SECCIÓN  / BIENVENIDA -->
+  <section id="inicio">
+    <div class="hero-content">
+      <div class="titulo-bienvenida" id="titulo"></div>
+      <p id="subtitulo" class="subtitulo oculto">UN NUEVO MOTIVO PARA SONREIR </p>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+<div class="barra-azul">
+  <div class="marquee">
+    <div class="marquee-content">
+    <span>🦷 Dr. Jesús Alejandro</span>
+    <span>🦷 Especialista en prótesis e implantes</span>
+    <span>🦷 Consultorio Dental OdontoMart</span>
+    <span>🦷 Protesis</span>
+    <span>🦷 Ortodoncia</span>
+    <span>🦷 Endodoncias</span>
+    <span>🦷 Implantes</span>
+    <span>🦷 Limpieza</span>
+    <span>🦷 Extracciones</span>
+  </div>
+</div>
+</div>
+
+
+
+ <!-- Sección Acerca de -->
+<section class="acerca-de scroll-animate" id="acerca-de" data-aos="fade-up">
+  <div class="contenedor">
+    <div class="imagen">
+      <img src="imagenes/acerca-imagen.jpg" alt="Dentista" class="imagen-animada" />
+    </div>
+    <div class="texto">
+      <h4>🦷 ACERCA DE</h4>
+      <p>
+        Dr. Jesus Alejandro Martinez Arredondo<br>
+        Especialista en prótesis e implantes
+      </p>
+      <h2>¿Quiénes Somos?</h2>
+      <p>
+        En OdontoMart hace 14 años surge la idea de crear una clínica dental al alcance de todos, 
+        una clínica donde se trabaje con honestidad y sin engaños, laborar con estándares altos de 
+        calidad para transformar sonrisas y mejorar la calidad de vida de cada paciente que nos visita. 
+      </p>
+
+      <div class="tabs">
+        <button class="tab active" onclick="mostrarInfo('vision')">Visión</button>
+        <button class="tab" onclick="mostrarInfo('mision')">Misión</button>
+        <button class="tab" onclick="mostrarInfo('valores')">Valores</button>
+      </div>
+
+      <div id="info-oculta">
+        <p id="vision" class="info-tab activa">
+          Ser reconocidos como líderes en el campo de la odontología de multiespecialidad en la cuidad de salamanaca 
+          y sus alrededores, destacando por la excelencia clínica, trayectoria, la innovación y la dedicación al bienestar
+           de nuestros pacientes, siendo referente en el cuidado dental integral, integrando constantemente avances científicos
+            y tecnológicos en nuestra práctica para ofrecer las mejores soluciones.
+        </p>
+        <p id="mision" class="info-tab">
+          En OdontoMart, nos comprometemos a proporcionar servicios odontológicos de multiespecialidad, centrados en la salud 
+          bucal integral de nuestros pacientes mediante un cuidado personalizado en tratamientos preventivos, correctivos y estéticos únicos,
+           contribuyendo en el bienestar de quienes confían en nuestro cuidado.
+        </p>
+        <ul id="valores" class="info-tab">
+          <li>Excelencia Clínica.</li>
+          <li>Honestidad.</li>
+          <li>Integridad y Ética Profesional.</li>
+          <li>Trabajo en Equipo.</li>
+          <li>Innovación.</li>
+          <li>Responsabilidad Social.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  function mostrarInfo(seccion) {
+    document.querySelectorAll('.tab').forEach(btn => btn.classList.remove('active'));
+    document.querySelectorAll('.info-tab').forEach(p => p.classList.remove('activa'));
+    document.getElementById(seccion).classList.add('activa');
+    const botonActivo = Array.from(document.querySelectorAll('.tab')).find(btn => btn.textContent.trim().toLowerCase() === seccion);
+    if (botonActivo) botonActivo.classList.add('active');
+  }
+</script>
+   
+
+
+<div class="barra-azul">
+  <div class="marquee">
+    <div class="marquee-content">
+    <span>🦷 Dr. Jesús Alejandro</span>
+    <span>🦷 Especialista en prótesis e implantes</span>
+    <span>🦷 Consultorio Dental OdontoMart</span>
+    <span>🦷 Protesis</span>
+    <span>🦷 Ortodoncia</span>
+    <span>🦷 Endodoncias</span>
+    <span>🦷 Implantes</span>
+    <span>🦷 Limpieza</span>
+    <span>🦷 Extracciones</span>
+  </div>
+</div>
+</div>
+
+  <!-- imagen ilustrativa-->
+  <section class="results scroll-animate" id="results" data-aos="fade-up">
+  <div class="separador"></div>
+<section class="results-section">
+      <h2 class="headline">
+        <span class="highlight">TE OBTENEMOS LOS MEJOR</span>ES RESULTADOS POSIBLES
+      </h2>
+  
+      <div class="image-comparison">
+        <img src="imagenes/blanqueamiento1.jpg" alt="Teeth Comparison" />
+        <div class="divider">
+          <div class="arrow">&larr; &rarr;</div>
+        </div>
+      </div>
+  
+      <div class="stats">
+        <div class="stat">
+          <h3>25%</h3>
+          <p>DIENTES MÁS BLANCOS</p>
+        </div>
+        <div class="stat">
+          <h3>1.5K</h3>
+          <p>CLIENTES FELICES</p>
+        </div>
+        <div class="stat">
+          <h3>30MIN</h3>
+          <p>TIEMPO TOTAL DE VISITA</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--Servicios-->
+  <section id="servicios" class="section-servicios">
+    <h1 class="title_card">🦷 NUESTROS SERVICIOS</h1>
+    <div class="scroll-wrapper">
+      <div class="contenedor-cards-scroll contenedor-cards">
+      <!-- CARD 1 -->
+      <div class="card">
+        <img src="imagenes/servicio_1.jpg" alt="Imagen 1">
+        <div class="contenido">
+          <h3>Prótesis</h3>
+          <p>Dispositivo odontológico diseñado para reemplazar piezas dentales ausentes y restaurar la funcionalidad masticatoria y estética. 
+            Pueden ser fijas (coronas, puentes) o removibles (parciales o totales), elaboradas con materiales biocompatibles que garantizan resistencia y adaptación oral.</p> 
+        </div>
+      </div>
+      <!-- CARD 2 -->
+      <div class="card">
+        <img src="imagenes/servicio_2.jpg" alt="Imagen 2">
+        <div class="contenido">
+          <h3>Ortodoncia</h3>
+          <p>Especialidad odontológica que corrige malposiciones dentales y alteraciones en la mordida mediante el uso de aparatos fijos o removibles. Su objetivo es mejorar
+             la función masticatoria, la estética dental y la salud oral a largo plazo.</p>
+        </div>
+      </div>
+      <!-- CARD 3 -->
+      <div class="card">
+        <img src="imagenes/servicio_3.jpg" alt="Imagen 3">
+        <div class="contenido">
+          <h3>Endodoncia</h3>
+          <p>Tratamiento odontológico enfocado en la preservación de piezas dentales cuya pulpa se encuentra inflamada o infectada. Consiste en la eliminación del tejido pulpar afectado,
+             desinfección de los conductos radiculares y sellado hermético para evitar reinfecciones.</p>
+        </div>
+      </div>
+      <!-- CARD 4 -->
+      <div class="card">
+        <img src="imagenes/servicio_4.jpg" alt="Imagen 4">
+        <div class="contenido">
+          <h3>Implantes </h3>
+          <p>Estructuras de titanio u otros materiales biocompatibles que se insertan quirúrgicamente en el hueso maxilar o mandibular para reemplazar la raíz de un diente perdido, proporcionando soporte a coronas, puentes o prótesis.</p>
+        </div>
+      </div>
+      <!-- CARD 5 -->
+      <div class="card">
+        <img src="imagenes/servicio_5.jpg" alt="Imagen 5">
+        <div class="contenido">
+          <h3>Limpieza</h3>
+          <p>Procedimiento preventivo que elimina la placa bacteriana, el sarro y las manchas superficiales de las piezas dentales mediante instrumentación mecánica y técnicas de pulido, contribuyendo a la prevención de enfermedades periodontales y caries.</p>
+        </div>
+      </div>
+      <!-- CARD 6 -->
+      <div class="card">
+        <img src="imagenes/servicio_6.jpg" alt="Imagen 6">
+        <div class="contenido">
+          <h3>Extracciones</h3>
+          <p>Procedimiento quirúrgico para la remoción de una pieza dental que no puede ser conservada debido a daño severo, infección o problemas de alineación. </p>
+        </div>
+      </div>
+      <!-- CARD 1 -->
+      <div class="card">
+        <img src="imagenes/servicio_1.jpg" alt="Imagen 1">
+        <div class="contenido">
+          <h3>Prótesis</h3>
+          <p>Dispositivo odontológico diseñado para reemplazar piezas dentales ausentes y restaurar la funcionalidad masticatoria y estética. 
+            Pueden ser fijas (coronas, puentes) o removibles (parciales o totales), elaboradas con materiales biocompatibles que garantizan resistencia y adaptación oral.</p> 
+        </div>
+      </div>
+      <!-- CARD 2 -->
+      <div class="card">
+        <img src="imagenes/servicio_2.jpg" alt="Imagen 2">
+        <div class="contenido">
+          <h3>Ortodoncia</h3>
+          <p>Especialidad odontológica que corrige malposiciones dentales y alteraciones en la mordida mediante el uso de aparatos fijos o removibles. Su objetivo es mejorar
+             la función masticatoria, la estética dental y la salud oral a largo plazo.</p>
+        </div>
+      </div>
+      <!-- CARD 3 -->
+      <div class="card">
+        <img src="imagenes/servicio_3.jpg" alt="Imagen 3">
+        <div class="contenido">
+          <h3>Endodoncia</h3>
+          <p>Tratamiento odontológico enfocado en la preservación de piezas dentales cuya pulpa se encuentra inflamada o infectada. Consiste en la eliminación del tejido pulpar afectado,
+             desinfección de los conductos radiculares y sellado hermético para evitar reinfecciones.</p>
+        </div>
+      </div>
+      <!-- CARD 4 -->
+      <div class="card">
+        <img src="imagenes/servicio_4.jpg" alt="Imagen 4">
+        <div class="contenido">
+          <h3>Implantes </h3>
+          <p>Estructuras de titanio u otros materiales biocompatibles que se insertan quirúrgicamente en el hueso maxilar o mandibular para reemplazar la raíz de un diente perdido, proporcionando soporte a coronas, puentes o prótesis.</p>
+        </div>
+      </div>
+      <!-- CARD 5 -->
+      <div class="card">
+        <img src="imagenes/servicio_5.jpg" alt="Imagen 5">
+        <div class="contenido">
+          <h3>Limpieza</h3>
+          <p>Procedimiento preventivo que elimina la placa bacteriana, el sarro y las manchas superficiales de las piezas dentales mediante instrumentación mecánica y técnicas de pulido, contribuyendo a la prevención de enfermedades periodontales y caries.</p>
+        </div>
+      </div>
+      <!-- CARD 6 -->
+      <div class="card">
+        <img src="imagenes/servicio_6.jpg" alt="Imagen 6">
+        <div class="contenido">
+          <h3>Extracciones</h3>
+          <p>Procedimiento quirúrgico para la remoción de una pieza dental que no puede ser conservada debido a daño severo, infección o problemas de alineación. </p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+
+
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+    AOS.init({
+      duration: 2000,  
+      once: false,     
+      mirror: true     
+    });
+  </script>
+
+
+ <!-- Contacto -->
+<section class="contacto" id="contacto">
+  <h2>🦷 Ubicación</h2>
+  <p>"Tu Bienestar Dental es Nuestra Prioridad"¡OdontoMart te Espera!</p>
+  <div class="contenedor-contacto">
+    <div class="mapa">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3735.4384892087405!2d-101.20405542561423!3d20.57014318096692!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x842c85092cea4b93%3A0x759eb5625b74edd4!2sIgnacio%20Allende%20406%2C%20Centro%2C%2036700%20Salamanca%2C%20Gto.!5e0!3m2!1ses-419!2smx!4v1754629461992!5m2!1ses-419!2smx"
+        width="100%"
+        height="350"
+        style="border:0; border-radius: 12px;"
+        allowfullscreen=""
+        loading="lazy">
+      </iframe>
+    </div>
+
+    <div class="info-contacto">
+      <h3>Información de Contacto</h3>
+      <ul>
+        <li><strong>Dirección:</strong> Ignacio Allende 406, Centro, Salamanca, Gto.</li>
+        <li><strong>Horario:</strong> Lunes a Viernes 10:30 AM 2:30 PM</li>
+        <li> 4:30 PM - 7:00 PM</li>
+        <li> Sabado 10:30 AM - 2:30PM</li>
+        <li><strong>Teléfono Consultorio:</strong> 
+          <a href="tel:524641268205">(464) 126 82 05</a>
+        </li>
+        <li><strong>Teléfono WhatsApp:</strong> 
+          <a href="https://wa.me/524641174482" target="_blank">(464) 117 44 82</a>
+        </li>
+        
+        <li><strong>Correo:</strong> <a href="mailto:alejax50@hotmail.com">alejax50@hotmail.com</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+  
+ <!-- Footer-->
+  <footer class="footer">
+    <div class="footer-contenido">
+      <div class="logo-footer">
+        <img src="imagenes/Logo1.png" alt="Odontomart Logo">
+        <p>OdontoMart</p>
+      </div>
+      <div class="soporte">
+        <p><a href="#">Términos y Condiciones</a></p>
+        <p><a href="#">Aviso de Privacidad</a></p>
+      </div>
+      <div class="redes">
+        <a href="https://www.facebook.com/share/16nsDhBsgQ/" target="_blank">
+            <i class="fa-brands fa-facebook"></i>
+        </a>
+        <a href="https://www.instagram.com/odontomart_01?igsh=YmFpdDl0cHpuN2di" target="_blank">
+            <i class="fa-brands fa-instagram"></i>
+        </a>
+    </div>
+    
+    </div>
+    <p class="copy">© 2025 Odontomart. Todos los derechos reservados.</p>
+  </footer>
+  
+  <script src="https://kit.fontawesome.com/yourcode.js" crossorigin="anonymous"></script>
+  
+  <script>
+    const callBtn = document.getElementById('callBtn');
+    const callOverlay = document.getElementById('callOverlay');
+  
+    callBtn.addEventListener('click', () => {
+      callOverlay.style.display = 'flex';
+    });
+  
+    callOverlay.addEventListener('click', (e) => {
+      if (e.target === callOverlay) {
+        callOverlay.style.display = 'none';
+      }
+    });
+  </script>
+</body>
+</html>
